@@ -12,4 +12,7 @@ const express = require('express');
         expect(response.statusCode).toBe(200);
         expect(response.text).toBe('Hello, New Endpoint!');
     });
+        app.get('/new', (req, res) => {
+          res.send('Hello, New Endpoint!');
+        });
 
